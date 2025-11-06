@@ -1,0 +1,6 @@
+{
+  "name": "Peppol 1.1 Dev",
+  "image": "mcr.microsoft.com/devcontainers/javascript-node:20",
+  "forwardPorts": [3000],
+  "postCreateCommand": "bash -lc 'if [ -f package.json ]; then (npm ci || npm install); else echo no package.json; fi'"
+}
